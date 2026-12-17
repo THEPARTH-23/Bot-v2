@@ -1,0 +1,54 @@
+[settings]
+storymode = true
+theme = "dark"
+storymodemethod = 1
+storymode_max_length = 1000
+allow_nsfw = false
+times_to_run = 1
+opacity = 0.9
+resolution_w = 1080
+resolution_h = 1920
+zoom = 1
+channel_name = "Reddit Tales"
+
+[ai]
+ai_similarity_enabled = false
+
+[settings.tts]
+voice_choice = "EdgeTTS"
+edge_voice_name = "en-US-AndrewNeural"
+random_voice = false
+elevenlabs_voice_name = "Bella"
+aws_polly_voice = "Matthew"
+streamlabs_polly_voice = "Matthew"
+tiktok_voice = "en_us_001"
+python_voice = "1"
+py_voice_num = "2"
+silence_duration = 0.3
+no_emojis = false
+openai_api_url = "https://api.openai.com/v1/"
+openai_voice_name = "alloy"
+openai_model = "tts-1"
+
+[settings.background]
+background_video = ""
+background_audio = ""
+background_audio_volume = 0.73
+enable_extra_audio = false
+background_thumbnail = false
+background_thumbnail_font_family = "arial"
+background_thumbnail_font_size = 96
+background_thumbnail_font_color = "255,255,255"
+
+[reddit.creds]
+2fa = false
+
+[reddit.thread]
+random = false
+post_id = ""
+max_comment_length = 500
+min_comment_length = 1
+post_lang = ""
+min_comments = 20
+blocked_words = ""
+subreddit = "Glitch_in_the_Matrix,HighStrangeness,TrueOffMyChest,confessions,conspiracy,nosleep,AskReddit"

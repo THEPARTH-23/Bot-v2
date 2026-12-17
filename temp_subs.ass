@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Viral,Arial Black,92,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,10,4,2,60,60,660,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.00,0:00:03.14,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}IN{\c&H00FFFFFF&\fscx100\fscy100} A WORLD
+Dialogue: 0,0:00:03.15,0:00:03.23,Viral,,0,0,0,,IN {\c&H0000FFFF&\fscx114\fscy114}A{\c&H00FFFFFF&\fscx100\fscy100} WORLD
+Dialogue: 0,0:00:03.22,0:00:03.51,Viral,,0,0,0,,IN A {\c&H0000FFFF&\fscx114\fscy114}WORLD{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.52,0:00:03.77,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}RULED{\c&H00FFFFFF&\fscx100\fscy100} BY TIKTOK
+Dialogue: 0,0:00:03.78,0:00:03.88,Viral,,0,0,0,,RULED {\c&H0000FFFF&\fscx114\fscy114}BY{\c&H00FFFFFF&\fscx100\fscy100} TIKTOK
+Dialogue: 0,0:00:03.89,0:00:04.41,Viral,,0,0,0,,RULED BY {\c&H0000FFFF&\fscx114\fscy114}TIKTOK{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.44,0:00:04.56,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}AND{\c&H00FFFFFF&\fscx100\fscy100} REDDIT'S ENDLESS
+Dialogue: 0,0:00:04.57,0:00:04.83,Viral,,0,0,0,,AND {\c&H0000FFFF&\fscx114\fscy114}REDDIT'S{\c&H00FFFFFF&\fscx100\fscy100} ENDLESS
+Dialogue: 0,0:00:04.89,0:00:05.14,Viral,,0,0,0,,AND REDDIT'S {\c&H0000FFFF&\fscx114\fscy114}ENDLESS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.15,0:00:05.53,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}SCROLL{\c&H00FFFFFF&\fscx100\fscy100} MEET SARAH
+Dialogue: 0,0:00:05.63,0:00:05.77,Viral,,0,0,0,,SCROLL {\c&H0000FFFF&\fscx114\fscy114}MEET{\c&H00FFFFFF&\fscx100\fscy100} SARAH
+Dialogue: 0,0:00:05.78,0:00:06.09,Viral,,0,0,0,,SCROLL MEET {\c&H0000FFFF&\fscx114\fscy114}SARAH{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.19,0:00:06.29,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}YOUR{\c&H00FFFFFF&\fscx100\fscy100} TYPICAL INTERNET
+Dialogue: 0,0:00:06.30,0:00:06.67,Viral,,0,0,0,,YOUR {\c&H0000FFFF&\fscx114\fscy114}TYPICAL{\c&H00FFFFFF&\fscx100\fscy100} INTERNET
+Dialogue: 0,0:00:06.68,0:00:07.02,Viral,,0,0,0,,YOUR TYPICAL {\c&H0000FFFF&\fscx114\fscy114}INTERNET{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.03,0:00:07.38,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}JUNKIE{\c&H00FFFFFF&\fscx100\fscy100} THE HUSS
+Dialogue: 0,0:00:07.68,0:00:07.82,Viral,,0,0,0,,JUNKIE {\c&H0000FFFF&\fscx114\fscy114}THE{\c&H00FFFFFF&\fscx100\fscy100} HUSS
+Dialogue: 0,0:00:07.84,0:00:08.05,Viral,,0,0,0,,JUNKIE THE {\c&H0000FFFF&\fscx114\fscy114}HUSS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.06,0:00:08.25,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}HUSS{\c&H00FFFFFF&\fscx100\fscy100} HUSS' CHALLENGE
+Dialogue: 0,0:00:08.26,0:00:08.43,Viral,,0,0,0,,HUSS {\c&H0000FFFF&\fscx114\fscy114}HUSS'{\c&H00FFFFFF&\fscx100\fscy100} CHALLENGE
+Dialogue: 0,0:00:08.44,0:00:08.79,Viral,,0,0,0,,HUSS HUSS' {\c&H0000FFFF&\fscx114\fscy114}CHALLENGE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.80,0:00:08.96,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}HIT{\c&H00FFFFFF&\fscx100\fscy100} LIKE WILDFIRE
+Dialogue: 0,0:00:08.97,0:00:09.12,Viral,,0,0,0,,HIT {\c&H0000FFFF&\fscx114\fscy114}LIKE{\c&H00FFFFFF&\fscx100\fscy100} WILDFIRE
+Dialogue: 0,0:00:09.13,0:00:09.80,Viral,,0,0,0,,HIT LIKE {\c&H0000FFFF&\fscx114\fscy114}WILDFIRE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.85,0:00:10.18,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}IGNITING{\c&H00FFFFFF&\fscx100\fscy100} HER INSATIABLE
+Dialogue: 0,0:00:10.19,0:00:10.30,Viral,,0,0,0,,IGNITING {\c&H0000FFFF&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} INSATIABLE
+Dialogue: 0,0:00:10.31,0:00:10.88,Viral,,0,0,0,,IGNITING HER {\c&H0000FFFF&\fscx114\fscy114}INSATIABLE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.18,0:00:11.53,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}AMIDST{\c&H00FFFFFF&\fscx100\fscy100} THE ELECTRIFYING
+Dialogue: 0,0:00:11.55,0:00:11.63,Viral,,0,0,0,,AMIDST {\c&H0000FFFF&\fscx114\fscy114}THE{\c&H00FFFFFF&\fscx100\fscy100} ELECTRIFYING
+Dialogue: 0,0:00:11.62,0:00:12.24,Viral,,0,0,0,,AMIDST THE {\c&H0000FFFF&\fscx114\fscy114}ELECTRIFYING{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.25,0:00:12.66,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}MANIA{\c&H00FFFFFF&\fscx100\fscy100} SHE DIVES
+Dialogue: 0,0:00:12.70,0:00:12.88,Viral,,0,0,0,,MANIA {\c&H0000FFFF&\fscx114\fscy114}SHE{\c&H00FFFFFF&\fscx100\fscy100} DIVES
+Dialogue: 0,0:00:12.89,0:00:13.20,Viral,,0,0,0,,MANIA SHE {\c&H0000FFFF&\fscx114\fscy114}DIVES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.21,0:00:13.39,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}DEEP{\c&H00FFFFFF&\fscx100\fscy100} INTO THE
+Dialogue: 0,0:00:13.40,0:00:13.62,Viral,,0,0,0,,DEEP {\c&H0000FFFF&\fscx114\fscy114}INTO{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:13.63,0:00:13.72,Viral,,0,0,0,,DEEP INTO {\c&H0000FFFF&\fscx114\fscy114}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.73,0:00:14.01,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}RABBIT{\c&H00FFFFFF&\fscx100\fscy100} HOLE SPIRALING
+Dialogue: 0,0:00:14.02,0:00:14.31,Viral,,0,0,0,,RABBIT {\c&H0000FFFF&\fscx114\fscy114}HOLE{\c&H00FFFFFF&\fscx100\fscy100} SPIRALING
+Dialogue: 0,0:00:14.34,0:00:14.86,Viral,,0,0,0,,RABBIT HOLE {\c&H0000FFFF&\fscx114\fscy114}SPIRALING{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.87,0:00:15.08,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}INTO{\c&H00FFFFFF&\fscx100\fscy100} A VIRTUAL
+Dialogue: 0,0:00:15.09,0:00:15.17,Viral,,0,0,0,,INTO {\c&H0000FFFF&\fscx114\fscy114}A{\c&H00FFFFFF&\fscx100\fscy100} VIRTUAL
+Dialogue: 0,0:00:15.17,0:00:15.57,Viral,,0,0,0,,INTO A {\c&H0000FFFF&\fscx114\fscy114}VIRTUAL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.58,0:00:15.96,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}NIGHTMARE{\c&H00FFFFFF&\fscx100\fscy100} ECHOS OF
+Dialogue: 0,0:00:16.27,0:00:16.63,Viral,,0,0,0,,NIGHTMARE {\c&H0000FFFF&\fscx114\fscy114}ECHOS{\c&H00FFFFFF&\fscx100\fscy100} OF
+Dialogue: 0,0:00:16.64,0:00:16.72,Viral,,0,0,0,,NIGHTMARE ECHOS {\c&H0000FFFF&\fscx114\fscy114}OF{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.71,0:00:16.79,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}A{\c&H00FFFFFF&\fscx100\fscy100} DARK FORCE
+Dialogue: 0,0:00:16.79,0:00:17.01,Viral,,0,0,0,,A {\c&H0000FFFF&\fscx114\fscy114}DARK{\c&H00FFFFFF&\fscx100\fscy100} FORCE
+Dialogue: 0,0:00:17.02,0:00:17.31,Viral,,0,0,0,,A DARK {\c&H0000FFFF&\fscx114\fscy114}FORCE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.32,0:00:17.60,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}FOLLOW{\c&H00FFFFFF&\fscx100\fscy100} HER EVERY
+Dialogue: 0,0:00:17.62,0:00:17.78,Viral,,0,0,0,,FOLLOW {\c&H0000FFFF&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} EVERY
+Dialogue: 0,0:00:17.80,0:00:17.96,Viral,,0,0,0,,FOLLOW HER {\c&H0000FFFF&\fscx114\fscy114}EVERY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.98,0:00:18.28,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}CLICK{\c&H00FFFFFF&\fscx100\fscy100} CREATING A
+Dialogue: 0,0:00:18.30,0:00:18.67,Viral,,0,0,0,,CLICK {\c&H0000FFFF&\fscx114\fscy114}CREATING{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:18.68,0:00:18.76,Viral,,0,0,0,,CLICK CREATING {\c&H0000FFFF&\fscx114\fscy114}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.75,0:00:19.17,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}WHIRLWIND{\c&H00FFFFFF&\fscx100\fscy100} OF OBSESSION
+Dialogue: 0,0:00:19.18,0:00:19.26,Viral,,0,0,0,,WHIRLWIND {\c&H0000FFFF&\fscx114\fscy114}OF{\c&H00FFFFFF&\fscx100\fscy100} OBSESSION
+Dialogue: 0,0:00:19.26,0:00:19.70,Viral,,0,0,0,,WHIRLWIND OF {\c&H0000FFFF&\fscx114\fscy114}OBSESSION{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.01,0:00:20.24,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}HUSS{\c&H00FFFFFF&\fscx100\fscy100} HUSS HUSS'
+Dialogue: 0,0:00:20.25,0:00:20.43,Viral,,0,0,0,,HUSS {\c&H0000FFFF&\fscx114\fscy114}HUSS{\c&H00FFFFFF&\fscx100\fscy100} HUSS'
+Dialogue: 0,0:00:20.44,0:00:20.74,Viral,,0,0,0,,HUSS HUSS {\c&H0000FFFF&\fscx114\fscy114}HUSS'{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.76,0:00:20.85,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}THE{\c&H00FFFFFF&\fscx100\fscy100} HAUNTING ECHO
+Dialogue: 0,0:00:20.86,0:00:21.16,Viral,,0,0,0,,THE {\c&H0000FFFF&\fscx114\fscy114}HAUNTING{\c&H00FFFFFF&\fscx100\fscy100} ECHO
+Dialogue: 0,0:00:21.17,0:00:21.40,Viral,,0,0,0,,THE HAUNTING {\c&H0000FFFF&\fscx114\fscy114}ECHO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.41,0:00:21.70,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}LURES{\c&H00FFFFFF&\fscx100\fscy100} HER IN
+Dialogue: 0,0:00:21.71,0:00:21.81,Viral,,0,0,0,,LURES {\c&H0000FFFF&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} IN
+Dialogue: 0,0:00:21.82,0:00:22.02,Viral,,0,0,0,,LURES HER {\c&H0000FFFF&\fscx114\fscy114}IN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.06,0:00:22.34,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}GRIPPING{\c&H00FFFFFF&\fscx100\fscy100} HER CAPTIVE
+Dialogue: 0,0:00:22.35,0:00:22.46,Viral,,0,0,0,,GRIPPING {\c&H0000FFFF&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} CAPTIVE
+Dialogue: 0,0:00:22.47,0:00:22.83,Viral,,0,0,0,,GRIPPING HER {\c&H0000FFFF&\fscx114\fscy114}CAPTIVE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.84,0:00:22.93,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}TO{\c&H00FFFFFF&\fscx100\fscy100} THIS UNRELENTING
+Dialogue: 0,0:00:22.94,0:00:23.09,Viral,,0,0,0,,TO {\c&H0000FFFF&\fscx114\fscy114}THIS{\c&H00FFFFFF&\fscx100\fscy100} UNRELENTING
+Dialogue: 0,0:00:23.11,0:00:23.63,Viral,,0,0,0,,TO THIS {\c&H0000FFFF&\fscx114\fscy114}UNRELENTING{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.64,0:00:24.01,Viral,,0,0,0,,{\c&H0000FFFF&\fscx114\fscy114}ADDICTION{\c&H00FFFFFF&\fscx100\fscy100}
